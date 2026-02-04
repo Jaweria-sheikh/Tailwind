@@ -1,0 +1,30 @@
+.about{
+    font-family: "Henny Penny", system-ui;
+    font-size: 45px;
+    position: relative;
+    animation-name: text;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+}
+@keyframes text {
+    0%{
+        color: rgb(106, 61, 185);
+        top: 0px;
+    }
+     25%{
+        color: rgb(194, 107, 237);
+        top: 20px;
+    }
+     50%{
+        color: rgb(181, 55, 172);
+        top: 50px;
+    }
+     75%{
+        color: rgb(74, 177, 225);
+        top: 70px;
+    }
+    100%{
+        color: rgb(252, 35, 129);
+        top: 0;
+    }
+}
